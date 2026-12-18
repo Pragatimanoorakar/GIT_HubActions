@@ -1,0 +1,28 @@
+#Github actions steps
+
+#workflow
+#should have name
+
+name: hello
+# On tells when the workflow should run
+on: 
+  workflow_dispatch:
+  push:
+
+#jobs
+#should be inside the workflow
+
+jobs:
+ say-hello:
+   #create ephermal container with ubuntu running
+    runs-on: ubuntu-latest
+    steps:
+       - name: say hello
+         run: echo "hello"
+ 
+#steps
+#should be inside the job
+
+#actions
+#should be inside the steps
+
