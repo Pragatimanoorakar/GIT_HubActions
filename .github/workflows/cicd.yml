@@ -10,18 +10,21 @@ on:
         - name: clone the code
           run: echo"cloning the code"
    build:
+        needs: [code]
         runs-on: ubuntu-latest
         steps:
         - name: build the code
           run: echo"building the code"
           
-  test:
+  test: 
+       needs: [build]
        runs-on: ubuntu-latest
        steps:
          - name: testing the code
            run: echo"testing the code"
 
  deploy:
+     needs: [build , test]
      runs-on: ubuntu-latest
      steps:
        - name: deploying the code
