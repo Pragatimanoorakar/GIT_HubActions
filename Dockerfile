@@ -1,11 +1,9 @@
-FROM python:3.13-slim
+FROM ubuntu:20.2.1
 
 WORKDIR /app
 
 COPY . .
 
-RUN python -v
+RUN echo "hi Pragai"
 
-EXPOSE 80
 
-CMD ["gunicorn","--bind", "0.0.0.0:80", "app:app"]
