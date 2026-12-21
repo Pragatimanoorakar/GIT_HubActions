@@ -7,7 +7,7 @@ name: hello
 # On tells when the workflow should run
 on: 
   workflow_dispatch:
-  push:
+ # push:
 
 #jobs
 #should be inside the workflow
