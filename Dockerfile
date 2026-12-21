@@ -1,4 +1,4 @@
-FROM ubuntu:20.2.1
+FROM ubuntu:latest
 
 WORKDIR /app
 
