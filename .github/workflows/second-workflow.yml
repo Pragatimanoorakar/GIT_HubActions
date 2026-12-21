@@ -1,6 +1,5 @@
 name: second work-flow
 on: 
-    push:
     workflow_dispatch:
 jobs: 
     hello-jobs:
