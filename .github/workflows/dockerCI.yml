@@ -20,7 +20,7 @@ jobs:
          password: ${{ secrets.DOCKERHUB_TOKEN }}
          
 
-      #STEP 3 build and push docker image
+      #STEP 3 build and push docker image which is available
      - name: docker build and push image
        uses: docker/build-push-action@v2
        with:
