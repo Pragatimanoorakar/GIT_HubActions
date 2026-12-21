@@ -22,9 +22,7 @@ jobs:
 
       #STEP 3 build and push docker image which is available
      - name: docker build and push image
-       uses: docker/build-push-action@v2
+       uses: docker/build-push-action@v7
        with:
-         context: .
-         file: ./dockerfile
          push: true
          tags: ${{ vars.DOCKERHUB_USERNAME }}/latest:v1.0.0
